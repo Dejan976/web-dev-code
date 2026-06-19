@@ -1,0 +1,36 @@
+body{
+    font-family: Arial,sans-serif;
+    margin:0;
+}
+.page{
+
+    max-width:1200px;
+    padding:20px;
+}
+.row{
+    display: grid;
+    gap:5px;
+}
+.box{
+    
+    background-color: lightpink;
+    padding: 20px;
+    border:1px solid black;
+    border-radius: 20px;
+    height:200px;
+}
+.long-content{
+    white-space: nowrap;
+}
+.box--visible{
+    overflow:visible;
+}
+.box--hidden{
+    overflow:hidden;
+}
+.box--scroll{
+    overflow:scroll;
+}
+.box--auto{
+    overflow:auto;
+}

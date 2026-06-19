@@ -1,0 +1,38 @@
+body{
+    font-family: Arial,sans-serif;
+    margin:0;
+}
+.page{
+    max-width: max-content;
+    padding: 20pxs;
+    margin:0 auto;
+}
+.filler{
+    min-height:800px;
+}
+.sticky-header{
+    position:sticky;
+    top:0;
+    background-color: silver;
+    border:2px solid gray;
+}
+.relative-parent{
+    position:relative;
+}
+.badge{
+    position:absolute;
+    top: 12px;right:12px;
+    padding: 7px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: green;
+    color:white;
+}
+.chat-fab{
+    position:fixed;
+    bottom: 18px; right:18px;
+    width:30px;
+    height:30px; 
+    border-radius: 15px;
+    box-shadow: 8px 4px 8px grey;
+}

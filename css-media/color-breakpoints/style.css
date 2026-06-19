@@ -1,0 +1,44 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color: bisque;
+}
+.page{
+    width:max-content;
+    margin:0 auto;
+    padding: 20px;
+}
+.card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+.mode{
+    background-color: black;
+    color:white;
+}
+@media (max-width:768px){
+    body{
+        background-color: red;
+    }
+    .card{
+        background-color: blue;
+    }
+    .mode{
+        background-color: yellow;
+        color:black;
+    }
+}
+
+@media (max-width:480px){
+body{
+    background-color: lightblue;
+}
+.card{
+    background-color: lightpink;
+}
+.mode{
+    background-color: green;
+    color:white;
+}
+}

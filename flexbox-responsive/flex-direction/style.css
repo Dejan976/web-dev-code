@@ -1,0 +1,21 @@
+body{
+    margin:0;
+    font-family: Arial,sans-serif;
+}
+.page{
+    width:1200px;
+    margin:0 auto;
+}
+.demo{
+    background-color: silver;
+    padding: 20px;
+    border: 1px solid black;;
+    border-radius: 15px;
+}
+.box{
+    display:flex;
+    gap:10px;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+}

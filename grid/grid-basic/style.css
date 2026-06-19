@@ -1,0 +1,25 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color: steelblue;
+}
+.page{
+    width:1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: 120px;
+    gap:12px;
+
+}
+.tile{
+    background-color: silver;
+    border:1px solid grey;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

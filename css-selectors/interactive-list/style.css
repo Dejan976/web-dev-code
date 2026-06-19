@@ -1,0 +1,30 @@
+.items li{
+    padding: 20px;
+}
+li:hover{
+    background-color:lightblue !important;
+}
+li:focus{
+    border:2px solid black;
+}
+.items li:first-child{
+    background-color: lightpink;
+}
+.items li:last-child{
+    color:black;
+}
+.items li:nth-child(2){
+    background-color: lightyellow;
+}
+li::before {
+    content:"*";
+}
+li::after{
+    content:"*";
+};
+ li::first-letter{
+font-size: 20px;
+}
+.items li::first-line{
+    background-color:lightgreen;
+}

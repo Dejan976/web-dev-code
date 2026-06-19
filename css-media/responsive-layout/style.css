@@ -1,0 +1,49 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+.page{
+    padding: 20px;
+}
+.feature__img {
+     max-width: 100%;
+      height: auto; 
+      display: block;
+     }
+     .feature{
+        background-color: pink;
+        border: 1px solid black;
+        border-radius: 10px;
+     }
+     @media (min-width:900px){
+        .feature{
+            display: flex;
+            gap:10px;
+            align-items: center;
+            padding: 30px;
+            
+        }
+        .feature__img{
+            width:420px;
+        }
+        .title{
+            font-size: 40px;
+        }
+        .eyebrow{
+            font-size: 20px;;
+        }
+        .desc{
+            font-size: 18px;
+            line-height: 35px;
+        }
+     }
+     @media (min-width:600px){
+        .feature{
+        padding: 20px;
+        }
+     }
+     @media (min-width:389px){
+        .feature{
+            padding: 10px;
+        }
+     }

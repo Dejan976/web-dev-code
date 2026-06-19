@@ -1,0 +1,31 @@
+body{
+    font-family: Arial,sans-serif;
+    margin:0;
+}
+.page{
+    margin:0 auto;
+    max-width: max-content;
+    padding: 20px;;
+}
+.playground{
+    padding: 20px;
+    background-color: lightgray;
+    display: flex;
+    gap:10px;
+}
+.box{
+    min-height:200px;
+    background-color: grey;
+    padding:20px;
+    border:2px solid black;
+}
+.box--two{
+    border:8px solid black;
+}
+.box--one{
+    margin-bottom:24px;
+    padding:10px;
+}
+.box--three{
+    padding: 32px;;
+}

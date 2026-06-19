@@ -1,0 +1,17 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+.hero{
+    height: 70vh;
+    color:beige;
+    background-image: url(assets/hero-bg.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(assets/dots.svg), url(assets/hero-bg.svg);
+    background-size: 260px 260px, cover;
+    background-repeat: no-repeat;
+    background-position: top left, center;
+    background-attachment:fixed;
+}

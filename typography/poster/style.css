@@ -1,0 +1,30 @@
+body{
+    margin:0;
+    font-family: Arial,sans-serif;
+    background-color: lightgrey;
+    
+}
+.poster{
+    margin: 0 auto;
+    width: 520px;
+    padding: 20px;
+    background-color: beige;
+    border:1px solid black;
+    border-radius: 20px;
+    text-align: center;
+}
+.headline{
+    font-size: 3em;
+    font-weight: 800;
+}
+.tagline{
+    font-size: 15px;
+}
+.subhead{
+font-style: italic;
+}
+.label{
+    font-weight:bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}

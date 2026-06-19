@@ -1,0 +1,31 @@
+body{
+    font-family: Arial,sans-serif;
+    margin:0;
+}
+.page{
+    max-width: max-content;
+    margin:0 auto;
+    padding:20px;
+}
+.row{
+    display: grid;
+    gap:10px;
+}
+.panel{
+    background-color:lightblue;
+    border:1px solid black;
+    border-radius: 15px;
+    padding: 15px;
+
+}
+.panel--default{
+    padding: 28px;
+
+}
+.panel--borderbox{
+    box-sizing: border-box;
+    padding:28px;
+}
+.panel--shadow{
+    box-shadow: 8px 4px 8px grey;
+}

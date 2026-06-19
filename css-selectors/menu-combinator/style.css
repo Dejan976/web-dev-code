@@ -1,0 +1,9 @@
+.menu a{
+    color:black;
+}
+ul > li{
+    padding: 50x;
+}
+li:first-child + li {
+    background-color: lightblue;
+}

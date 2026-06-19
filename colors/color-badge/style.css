@@ -1,0 +1,35 @@
+body{
+    margin:0;
+    font-family: Arial,sans-serif;
+    background-color:lightpink;
+}
+.page{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card{
+    background-color: beige;
+    padding:20px;
+    border-radius: 20px;
+    border:1px solid black
+}
+.title{
+    color:black;
+}
+.subtitle{
+    color:grey;
+}
+.badge--good{
+    background-color: green;
+    color:white;
+}
+.badge--warn{
+    background-color: orange;
+    color:grey;
+}
+.badge--bad{
+background-color: red;
+color: black;
+}

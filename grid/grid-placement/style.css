@@ -1,0 +1,33 @@
+body{
+    margin:0;
+    font-family: Arial,sans-serif;
+    background-color: lightyellow;
+}
+.page{
+    width:1200px;
+    margin:0 auto;
+    padding:20px;
+}
+.board{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-auto-rows: 110px;
+    justify-content:start ;
+    align-items: start;
+}
+.block{
+    background-color: silver;
+    border: 1px solid black;
+    border-radius: 5px;
+    text-align: center;
+}
+.block--a{
+    grid-column: 1/3;
+}
+.block--d{
+    grid-row:2/4;
+}
+.board{
+     justify-content:center ;
+    align-items: center;
+}

@@ -1,0 +1,26 @@
+*{
+    margin:0;
+    paddding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: steelblue;
+}
+h1{
+    color:silver;
+}
+.card{
+    padding: 20x;
+    border:2px solid black;
+    width:800px;
+}
+.role{
+    font-style: italic;
+}
+.bio{
+    font-weight:bold;
+}
+#name{
+    font-size: 70px;
+}

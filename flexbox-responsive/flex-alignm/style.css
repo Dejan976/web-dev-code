@@ -1,0 +1,19 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.page{
+    margin:0 auto;
+    width:1200px;
+}
+.stage{
+    height:220px;
+    background-color: steelblue;
+    border:1px solid black;
+    border-radius:15px;
+    display:flex;
+    gap:10px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
